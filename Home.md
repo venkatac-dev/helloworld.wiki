@@ -1,2 +1,30 @@
 Welcome to the helloworld wiki!
 
+Team will meet twice weekly on
+1. Monday at 1:45 PM: to discuss what to achieve in the week
+2. Friday at 10:00 AM: to discuss what has been achieved in the week and challenges faced
+
+
+Iteration 1 (10/02/2017 - 10/15/2017) Plan:
+
+a. Goal: Create login/registration screen for users and authenticate user access
+
+Use Case 1: As a new user to the application, I want to register for the application access by filling out  the form provided on mobile screen with required information such as Phone number, Display name and Display image and by agreeing to the terms and conditions of the application. Any errors or disagreeing with the terms and conditions should return the user to the first registration screen with appropriate error message and suggestion.
+
+Tasks:
+1. Create login/registration interface using HTML5, CSS and Mobile jQuery
+2. Build database tables (Couchbase buckets) for storing user details
+3. Build services in JavaScript that map UI to database for updating and
+authenticating application access to users
+
+Use Case 2: As a registered user, I would be able to login to the application. Also, I should be provided with an option to logout of the application.
+
+Tasks:
+1. Test login screen by creating dummy users and make sure that everything works as expected
+2. Report any issues/bugs that my raise and test again after fixing issues
+
+Task/Work Distribution:
+Akila Santhoshi Vegesna: Use Case 1 (Task 1)
+Venkata Chakradhar Reddy Challa: Use Case 1 (Task 2 & Task 3) 
+Ashish Kumar Mekala: Use Case 2 (Task 1 & Task 2)
+Additional Task (for whole team): Document work process and integrate it with other team member’s documentation.
