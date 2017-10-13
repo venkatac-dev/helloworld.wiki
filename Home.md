@@ -4,6 +4,7 @@ Team will meet twice weekly on
 1. Monday at 1:45 PM: to discuss what to achieve in the week
 2. Friday at 10:00 AM: to discuss what has been achieved in the week and challenges faced
 
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/1raR5K20SubNN3jVZILlJESk2jnIMaX9GT8kE13hrUd0/edit?usp=sharing)
 
 #### Iteration 1 (10/02/2017 - 10/15/2017) Plan:
 
