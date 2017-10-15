@@ -17,15 +17,20 @@ Tasks:
 2. Build database tables (Couchbase buckets) for storing user details
 3. Build services in JavaScript that map UI to database for updating and
 authenticating application access to users
+4. Code review and refactoring
+5. Defect fixes
 
 Use Case 2: As a registered user, I would be able to login to the application. Also, I should be provided with an option to logout of the application.
 
 Tasks:
-1. Test login screen by creating dummy users and make sure that everything works as expected
-2. Report any issues/bugs that my raise and test again after fixing issues
+1. Research and Install Unit test framework into the code base
+2. Test login screen by creating dummy users and make sure that everything works as expected
+3. Report any issues/bugs that my raise and test again after fixing issues
+4. Code review and refactoring
+5. Defect fixes
 
 Task/Work Distribution:
 Akila Santhoshi Vegesna: Use Case 1 (Task 1)
-Venkata Chakradhar Reddy Challa: Use Case 1 (Task 2 & Task 3) 
-Ashish Kumar Mekala: Use Case 2 (Task 1 & Task 2)
+Venkata Chakradhar Reddy Challa: Use Case 1 (Task 2, 3, 4 & 5), Use Case 2 (Task 1, 4 & 5) 
+Ashish Kumar Mekala: Use Case 2 (Task 2 & Task 3)
 Additional Task (for whole team): Document work process and integrate it with other team member’s documentation.
