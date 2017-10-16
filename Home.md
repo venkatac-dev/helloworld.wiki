@@ -34,3 +34,22 @@ Akila Santhoshi Vegesna: Use Case 1 (Task 1)
 Venkata Chakradhar Reddy Challa: Use Case 1 (Task 2, 3, 4 & 5), Use Case 2 (Task 1, 4 & 5) 
 Ashish Kumar Mekala: Use Case 2 (Task 2 & Task 3)
 Additional Task (for whole team): Document work process and integrate it with other team member’s documentation.
+
+
+Tasks pushed to next Iteration (2):
+1. An option to logout of the application development.
+2. Test cases are not implemented properly and needs code changes. Full test coverage is not done.
+
+Take Away from Iteration 1:
+
+What done well:
+1. Team is active and engaged in work
+2. Progressive and able to provide in-time deliveries
+3. Able to work independently and as a team
+
+To consider:
+1. Team needs to focus on improving technical skills
+2. Pro-activeness to bug-fixing needs to improved
+
+
+
