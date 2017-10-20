@@ -10,7 +10,7 @@ Team will meet twice weekly on
 
 ###### a. Goal: Create login/registration screen for users and authenticate user access
 
-######## Use Case 1: As a new user to the application, I want to register for the application access by filling out  the form provided on mobile screen with required information such as Phone number, Display name and Display image and by agreeing to the terms and conditions of the application. Any errors or disagreeing with the terms and conditions should return the user to the first registration screen with appropriate error message and suggestion.
+####### Use Case 1: As a new user to the application, I want to register for the application access by filling out  the form provided on mobile screen with required information such as Phone number, Display name and Display image and by agreeing to the terms and conditions of the application. Any errors or disagreeing with the terms and conditions should return the user to the first registration screen with appropriate error message and suggestion.
 
 ########## Tasks:
 1. Create login/registration interface using HTML5, CSS and Mobile jQuery
