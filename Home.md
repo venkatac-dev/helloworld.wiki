@@ -40,14 +40,14 @@ Tasks pushed to next Iteration (2):
 1. An option to logout of the application development.
 2. Test cases are not implemented properly and needs code changes. Full test coverage is not done.
 
-######## Take Away from Iteration 1:
+###### Take Away from Iteration 1:
 
-########## What done well:
+What done well:
 1. Team is active and engaged in work
 2. Progressive and able to provide in-time deliveries
 3. Able to work independently and as a team
 
-########## To consider:
+To consider:
 1. Team needs to focus on improving technical skills
 2. Pro-activeness to bug-fixing needs to improved
 
