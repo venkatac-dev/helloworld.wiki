@@ -10,9 +10,9 @@ Team will meet twice weekly on
 
 ###### a. Goal: Create login/registration screen for users and authenticate user access
 
-####### Use Case 1: As a new user to the application, I want to register for the application access by filling out  the form provided on mobile screen with required information such as Phone number, Display name and Display image and by agreeing to the terms and conditions of the application. Any errors or disagreeing with the terms and conditions should return the user to the first registration screen with appropriate error message and suggestion.
+Use Case 1: As a new user to the application, I want to register for the application access by filling out  the form provided on mobile screen with required information such as Phone number, Display name and Display image and by agreeing to the terms and conditions of the application. Any errors or disagreeing with the terms and conditions should return the user to the first registration screen with appropriate error message and suggestion.
 
-########## Tasks:
+Tasks:
 1. Create login/registration interface using HTML5, CSS and Mobile jQuery
 2. Build database tables (Couchbase buckets) for storing user details
 3. Build services in JavaScript that map UI to database for updating and
@@ -20,23 +20,23 @@ authenticating application access to users
 4. Code review and refactoring
 5. Defect fixes
 
-######## Use Case 2: As a registered user, I would be able to login to the application. Also, I should be provided with an option to logout of the application.
+Use Case 2: As a registered user, I would be able to login to the application. Also, I should be provided with an option to logout of the application.
 
-########## Tasks:
+Tasks:
 1. Research and Install Unit test framework into the code base
 2. Test login screen by creating dummy users and make sure that everything works as expected
 3. Report any issues/bugs that my raise and test again after fixing issues
 4. Code review and refactoring
 5. Defect fixes
 
-######## Task/Work Distribution:
+Task/Work Distribution:
 Akila Santhoshi Vegesna: Use Case 1 (Task 1)
 Venkata Chakradhar Reddy Challa: Use Case 1 (Task 2, 3, 4 & 5), Use Case 2 (Task 1, 4 & 5) 
 Ashish Kumar Mekala: Use Case 2 (Task 2 & Task 3)
 Additional Task (for whole team): Document work process and integrate it with other team member’s documentation.
 
 
-######## Tasks pushed to next Iteration (2):
+Tasks pushed to next Iteration (2):
 1. An option to logout of the application development.
 2. Test cases are not implemented properly and needs code changes. Full test coverage is not done.
 
@@ -56,13 +56,13 @@ Additional Task (for whole team): Document work process and integrate it with ot
 
 ###### a. Goal: Finish moved tasks from Iteration 1
 
-######## Use Case 1: As a user, I should be provided with an option to logout of the application.
+Use Case 1: As a user, I should be provided with an option to logout of the application.
 
-########## Tasks:
+Tasks:
 1. Implement an option to logout of the application
 
-######## Use Case 2:  Implement remaining Unit test cases for login page (Including the functionalities developed in this iteration). Provide full test coverage.
+Use Case 2:  Implement remaining Unit test cases for login page (Including the functionalities developed in this iteration). Provide full test coverage.
 
-########## Tasks:
+Tasks:
 1. Implementing Unit test cases
 2. Code review/ refactoring
