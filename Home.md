@@ -52,4 +52,17 @@ To consider:
 2. Pro-activeness to bug-fixing needs to improved
 
 
+#### Iteration 2 (10/16/2017 - 10/29/2017) Plan:
 
+a. Goal: Finish moved tasks from Iteration 1
+
+Use Case 1: As a user, I should be provided with an option to logout of the application.
+
+Tasks:
+1. Implement an option to logout of the application
+
+Use Case 2:  Implement remaining Unit test cases for login page (Including the functionalities developed in this iteration). Provide full test coverage.
+
+Tasks:
+1. Implementing Unit test cases
+2. Code review/ refactoring
