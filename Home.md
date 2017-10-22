@@ -66,3 +66,17 @@ Use Case 2:  Implement remaining Unit test cases for login page (Including the f
 Tasks:
 1. Implementing Unit test cases
 2. Code review/ refactoring
+
+###### b. Goal: Allow user to tag textual information to an object (geo location)
+
+Use Case 1: As a user, I should be able to request the application to keep me logged in so that I do not have to go through the login screen every time I open the application upon successful login. This option should be provided at the login screen.
+
+Tasks:
+1. UI and functionality implementation 
+2. Code review/ refactoring
+
+Use Case 2: As a logged in user, I should be able to view the real-world objects on my mobile screen through the app interface. I should be able to give text as input to the application which could be tagged to a real-world object showing on my mobile screen
+
+Tasks:
+1. UI implementation to take input from user
+2. Build services to push user data to database
