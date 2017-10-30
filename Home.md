@@ -100,3 +100,18 @@ Use case 1: As a user, I should be able use the applicaiton on cloud. Database s
 
 Tasks:
 1. Research options to setup database on cloud and to move existing data on local database to cloud. Sync application data to database automatically
+
+Tasks pushed to next Iteration (2):
+1. User should be able to reset password using registered email.
+2. Full test coverage is not done.
+
+###### Take Away from Iteration 1:
+
+What done well:
+1. Team is active and engaged in work
+
+To consider:
+1. Needs to concentrate on in-time deliveries, stick to planned schedule
+2. Required to focus on improving technical skills
+3. Pro-activeness to bug-fixing needs to improved
+4. Sharing work and responsibilies among team should be focused (Do not depend/overload a member) 
