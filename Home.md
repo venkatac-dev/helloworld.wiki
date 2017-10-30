@@ -80,3 +80,23 @@ Use Case 2: As a logged in user, I should be able to view the real-world objects
 Tasks:
 1. UI implementation to take input from user
 2. Build services to push user data to database
+
+Use Case 3: Test that all the labels and functionalities are available and working as expected for above use cases developed in Iteration 2
+
+Tasks:
+1. Writing and executing test cases using testing framework
+2. Code review and refactoring
+
+###### c. Goal: Guest login to try application without signing up
+
+Use case 1: As a new user, I should be able to login into the applicaiton as a Guest without signing up
+
+Tasks:
+1. Insert a link with label "TRY IT NOW" which allows user to login to the application without signing up
+
+###### d. Goal: Research to set up database on cloud
+
+Use case 1: As a user, I should be able use the applicaiton on cloud. Database should be available on cloud rather than running on a local machine which may not be available all the times.
+
+Tasks:
+1. Research options to setup database on cloud and to move existing data on local database to cloud. Sync application data to database automatically
