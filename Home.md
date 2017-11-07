@@ -102,7 +102,7 @@ Tasks:
 1. Research options to setup database on cloud and to move existing data from the local database to cloud. Sync application data to database automatically
 
 Tasks pushed to next Iteration (2):
-1. User should be able to reset password using registered email.
+1. The user should be able to reset the password using registered email.
 2. Full test coverage is not done.
 
 ###### Take Away from Iteration 1:
@@ -120,8 +120,9 @@ To consider:
 
 ###### a. Goal: Finish moved tasks from Iteration 2
 
-Use Case 1: As a user, I should be able to reset password using registered email.
-Use Case 2(Test): Provide full test coverage for use cases developed in iteration 2
+Use Case 1: As a user, I should be able to reset the password using registered email.
+
+Use Case 2(Test): Provide full test coverage for use cases developed in iteration 2.
 
 ###### b. Goal: Implement set up database on cloud
 
