@@ -114,4 +114,13 @@ To consider:
 1. Needs to concentrate on in-time deliveries, stick to planned schedule
 2. Required to focus on improving technical skills
 3. Pro-activeness to bug-fixing needs to improved
-4. Sharing work and responsibilies among team should be focused (Do not depend/overload a member) 
+4. Sharing work and responsibilities among team should be focused (Do not depend/overload a member) 
+
+#### Iteration 3 (10/30/2017 - 11/19/2017) Plan:
+
+###### a. Goal: Finish moved tasks from Iteration 2
+
+Use Case 1: As a user, I should be able to reset password using registered email.
+Use Case 2(Test): Provide full test coverage for use cases developed in iteration 2
+
+
