@@ -119,7 +119,7 @@ To consider:
 3. Pro-activeness to bug-fixing needs to improved
 4. Sharing work and responsibilities among team should be focused (Do not depend/overload a member) 
 
-#### Iteration 3 (10/30/2017 - 11/19/2017) Plan:
+#### Iteration 3 (10/30/2017 - 11/26/2017) Plan:
 
 ###### a. Goal: Finish moved tasks from Iteration 2
 
