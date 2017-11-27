@@ -130,3 +130,14 @@ Use case 1: As a user, I should be able to use the application on cloud. The dat
 
 Tasks:
 1. Implement setup database on cloud and to move existing data from the local database to cloud. Sync application data to database automatically
+
+###### c. Goal: Able to view tags from different users
+
+Use case 1: As a user, I should be able to look at the tags added by different users at a particular location  
+
+Tasks:
+1. UI Implementation
+2. Database Services implementation
+
+
+         
