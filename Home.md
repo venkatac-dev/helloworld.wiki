@@ -138,6 +138,4 @@ Use case 1: As a user, I should be able to look at the tags added by different u
 Tasks:
 1. UI Implementation
 2. Database Services implementation
-
-
          
